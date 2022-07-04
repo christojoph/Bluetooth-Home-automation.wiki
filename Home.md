@@ -1,0 +1,1 @@
+a solution to control home appliances using bluetooth device(smartphone)
